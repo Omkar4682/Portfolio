@@ -39,7 +39,7 @@ Currently pursuing my Master's in Computer Applications and focusing on Python, 
 ### Database
 
 * MySQL
-* 
+* postgres sql
 *MongoDB
 ### Tools & Platforms
 
